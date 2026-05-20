@@ -1,0 +1,17 @@
+.sorting-asc {
+    background-image: url('~angular-sortable-table/dist/images/sort_asc.png');
+    background-repeat: no-repeat;
+    background-position: center right;
+}
+
+.sorting-desc {
+    background-image: url('~angular-sortable-table/dist/images/sort_desc.png');
+    background-repeat: no-repeat;
+    background-position: center right;
+}
+
+.sorting-both {
+    background-image: url('~angular-sortable-table/dist/images/sort_both.png');
+    background-repeat: no-repeat;
+    background-position: center right;
+}
